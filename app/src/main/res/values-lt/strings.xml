@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">Eismo Map</string>
+
+    <string name="auth_logo_description">Eismo Map logotipas</string>
+    <string name="auth_subtitle">Lietuvos kelių oro sąlygos</string>
+    <string name="auth_tab_sign_in">Prisijungti</string>
+    <string name="auth_tab_register">Registruotis</string>
+    <string name="auth_reset_title">Atkurti slaptažodį</string>
+    <string name="auth_reset_subtitle">Įveskite el. pašto adresą, kad gautumėte slaptažodžio atkūrimo nuorodą.</string>
+
+    <string name="auth_email_label">El. paštas</string>
+    <string name="auth_password_label">Slaptažodis</string>
+    <string name="auth_confirm_password_label">Pakartokite slaptažodį</string>
+    <string name="auth_show_password">Rodyti slaptažodį</string>
+    <string name="auth_hide_password">Slėpti slaptažodį</string>
+
+    <string name="auth_sign_in_action">Prisijungti</string>
+    <string name="auth_register_action">Sukurti paskyrą</string>
+    <string name="auth_send_reset_action">Siųsti atkūrimo nuorodą</string>
+    <string name="auth_forgot_password_action">Pamiršote slaptažodį?</string>
+    <string name="auth_already_have_account">Jau turite paskyrą? Prisijunkite</string>
+    <string name="auth_back_to_sign_in">Grįžti į prisijungimą</string>
+
+    <string name="auth_reset_sent_generic">Jei paskyra su šiuo el. paštu egzistuoja, slaptažodžio atkūrimo nuoroda išsiųsta.</string>
+    <string name="auth_account_created_success">Paskyra sėkmingai sukurta</string>
+    <string name="auth_error_empty_email">Įveskite el. pašto adresą.</string>
+    <string name="auth_error_invalid_email_format">Įveskite teisingą el. pašto adresą.</string>
+    <string name="auth_error_empty_password">Įveskite slaptažodį.</string>
+    <string name="auth_error_weak_password">Slaptažodis per silpnas. Naudokite bent 6 simbolius.</string>
+    <string name="auth_error_passwords_do_not_match">Slaptažodžiai nesutampa.</string>
+    <string name="auth_error_invalid_credentials">Neteisingas el. paštas arba slaptažodis.</string>
+    <string name="auth_error_registration_generic">Nepavyko sukurti paskyros. Patikrinkite duomenis ir bandykite dar kartą.</string>
+    <string name="auth_error_network">Nėra interneto ryšio. Patikrinkite ryšį ir bandykite dar kartą.</string>
+    <string name="auth_error_too_many_requests">Per daug bandymų. Šiek tiek palaukite ir bandykite dar kartą.</string>
+    <string name="auth_error_reset_generic">Šiuo metu nepavyko išsiųsti atkūrimo nuorodos. Bandykite vėliau.</string>
+
+    <string name="action_sign_out">Atsijungti</string>
+    <string name="action_refresh">Atnaujinti</string>
+    <string name="action_retry">Bandyti dar kartą</string>
+    <string name="action_close">Uždaryti</string>
+    <string name="action_data_credit">Duomenų šaltinis</string>
+    <string name="action_more_options">Daugiau parinkčių</string>
+    <string name="action_clear_search">Išvalyti paiešką</string>
+    <string name="action_clear_filters">Išvalyti filtrus</string>
+
+    <string name="search_stations_hint">Ieškoti stotelės ar kelio</string>
+    <string name="search_icon_description">Ieškoti stotelių</string>
+    <string name="filter_warnings_only">Tik įspėjimai</string>
+    <string name="filter_road_type_all">Visi keliai</string>
+    <string name="filter_road_type_main">Magistraliniai (A)</string>
+    <string name="filter_road_type_other">Kiti keliai</string>
+    <string name="filter_road_type_description">Pasirinkti kelio tipo filtrą</string>
+    <string name="filter_surface">Danga</string>
+    <string name="filter_surface_count">Danga (%1$d)</string>
+    <string name="filter_surface_sheet_title">Filtruoti pagal kelio dangą</string>
+    <string name="filter_empty_results">Nėra stotelių, atitinkančių pasirinktus filtrus.</string>
+
+    <string name="map_last_updated_format">Atnaujinta: %1$s</string>
+    <string name="map_last_updated_never">Dar neatnaujinta</string>
+
+    <string name="sync_offline_showing_cached">Nėra ryšio — rodomos išsaugotos stotelės</string>
+    <string name="sync_offline_no_cache">Nėra interneto ryšio ir dar nėra išsaugotų stotelių.</string>
+    <string name="sync_error_showing_cached">Nepavyko atnaujinti stotelių. Rodomi išsaugoti duomenys.</string>
+    <string name="sync_error_no_cache">Nepavyko įkelti kelių oro stotelių. Bandykite dar kartą.</string>
+
+    <plurals name="stations_visible_total_count">
+        <item quantity="one">%1$d / %2$d stotelė</item>
+        <item quantity="few">%1$d / %2$d stotelės</item>
+        <item quantity="many">%1$d / %2$d stotelės</item>
+        <item quantity="other">%1$d / %2$d stotelių</item>
+    </plurals>
+
+    <string name="legend_title">Legenda</string>
+    <string name="legend_expand_description">Išskleisti legendą</string>
+    <string name="legend_collapse_description">Suskleisti legendą</string>
+    <string name="legend_warning_ring">Aktyvus įspėjimas</string>
+
+    <string name="data_credit_title">Duomenų ir žemėlapio šaltinis</string>
+    <string name="data_credit_weather_source">Kelių oro duomenys: Via Lietuva / eismoinfo.lt</string>
+    <string name="data_credit_map_source">Žemėlapio pagrindas: OpenFreeMap / OpenStreetMap bendruomenė</string>
+
+    <string name="value_no_data">Duomenų nėra</string>
+    <string name="value_with_unit">%1$s %2$s</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_meters_per_second">m/s</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_km">km</string>
+
+    <string name="detail_road_surface">Kelio danga</string>
+    <string name="detail_grip_coefficient">Sukibimo koeficientas</string>
+    <string name="detail_air_temperature">Oro temperatūra</string>
+    <string name="detail_road_temperature">Dangos temperatūra</string>
+    <string name="detail_wind">Vėjas</string>
+    <string name="detail_wind_gust_label">gūsiai</string>
+    <string name="detail_precipitation">Krituliai</string>
+    <string name="detail_visibility">Matomumas</string>
+    <string name="detail_collection_time">Surinkimo laikas</string>
+    <string name="detail_warnings_header">Įspėjimai ir pranešimai</string>
+    <string name="detail_warnings_none">Nėra</string>
+
+    <string name="surface_dry">Sausa</string>
+    <string name="surface_damp">Drėgna</string>
+    <string name="surface_wet">Šlapia</string>
+    <string name="surface_snow">Sniegas</string>
+    <string name="surface_slush">Pažliugęs sniegas</string>
+    <string name="surface_unknown">Nežinoma</string>
+
+    <string name="precip_none">Kritulių nėra</string>
+    <string name="precip_fog">Rūkas</string>
+    <string name="precip_mist">Migla</string>
+    <string name="precip_drizzle">Dulksna</string>
+    <string name="precip_light_drizzle">Silpna dulksna</string>
+    <string name="precip_light_precipitation">Silpni krituliai</string>
+    <string name="precip_light_rain">Silpnas lietus</string>
+    <string name="precip_light_rain_showers">Trumpalaikis silpnas lietus</string>
+    <string name="precip_moderate_rain">Vidutinis lietus</string>
+    <string name="precip_rain">Lietus</string>
+    <string name="precip_snow">Sniegas</string>
+    <string name="precip_sleet">Šlapdriba</string>
+
+    <string name="wind_dir_n">Šiaurės</string>
+    <string name="wind_dir_ne">Šiaurės rytų</string>
+    <string name="wind_dir_e">Rytų</string>
+    <string name="wind_dir_se">Pietryčių</string>
+    <string name="wind_dir_s">Pietų</string>
+    <string name="wind_dir_sw">Pietvakarių</string>
+    <string name="wind_dir_w">Vakarų</string>
+    <string name="wind_dir_nw">Šiaurės vakarų</string>
+    <string name="wind_dir_calm">Štilis</string>
+
+    <string name="warning_code_gs">Geros oro sąlygos</string>
+    <string name="warning_code_nms">Nesudėtingos meteorologinės sąlygos</string>
+    <string name="warning_code_ps">Patenkinamos eismo sąlygos</string>
+    <string name="warning_code_pk">Patenkinamos eismo sąlygos, prastas matomumas</string>
+    <string name="warning_code_bs">Blogos eismo sąlygos</string>
+    <string name="warning_code_bk">Blogos eismo sąlygos, prastas matomumas</string>
+    <string name="warning_code_ysms001">Ypač sudėtingos meteorologinės sąlygos</string>
+    <string name="warning_code_ysms_01">Ypač sudėtingos meteorologinės sąlygos (I lygis)</string>
+    <string name="warning_code_ysms_02">Ypač sudėtingos meteorologinės sąlygos (II–V lygis)</string>
+    <string name="warning_code_ysms003">Teorinis sniego kiekis per 24 val. – 15 cm ar daugiau</string>
+    <string name="warning_code_kr001">Lietus – silpni krituliai</string>
+    <string name="warning_code_kr013">Lijundra</string>
+    <string name="warning_code_mat001">Matomumas mažesnis nei 300 m</string>
+    <string name="warning_code_kdb_001">Kelio dangos būklė: Sausa</string>
+    <string name="warning_code_kdb_002">Kelio dangos būklė: Drėgna</string>
+    <string name="warning_code_kdb_003">Kelio dangos būklė: Šlapia</string>
+    <string name="warning_code_kdb_004">Kelio dangos būklė: Sniegas</string>
+    <string name="warning_code_kdb_057">Kelio dangos būklė: Pažliugęs sniegas</string>
+</resources>

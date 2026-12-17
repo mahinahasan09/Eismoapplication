@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">Eismo Map</string>
+
+    <string name="auth_logo_description">Eismo Map logo</string>
+    <string name="auth_subtitle">Lithuanian road weather conditions</string>
+    <string name="auth_tab_sign_in">Sign in</string>
+    <string name="auth_tab_register">Create account</string>
+    <string name="auth_reset_title">Reset password</string>
+    <string name="auth_reset_subtitle">Enter your email address to receive a password reset link.</string>
+
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_confirm_password_label">Confirm password</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+
+    <string name="auth_sign_in_action">Sign in</string>
+    <string name="auth_register_action">Create account</string>
+    <string name="auth_send_reset_action">Send reset link</string>
+    <string name="auth_forgot_password_action">Forgot password?</string>
+    <string name="auth_already_have_account">Already have an account? Sign in</string>
+    <string name="auth_back_to_sign_in">Back to sign in</string>
+
+    <string name="auth_reset_sent_generic">If an account exists for that email, a password reset link has been sent.</string>
+    <string name="auth_account_created_success">Account created successfully</string>
+    <string name="auth_error_empty_email">Please enter your email address.</string>
+    <string name="auth_error_invalid_email_format">Please enter a valid email address.</string>
+    <string name="auth_error_empty_password">Please enter your password.</string>
+    <string name="auth_error_weak_password">Password is too weak. Please use at least 6 characters.</string>
+    <string name="auth_error_passwords_do_not_match">Passwords do not match.</string>
+    <string name="auth_error_invalid_credentials">Invalid email or password.</string>
+    <string name="auth_error_registration_generic">Could not create account. Please check your details and try again.</string>
+    <string name="auth_error_network">No internet connection. Please check your network and try again.</string>
+    <string name="auth_error_too_many_requests">Too many attempts. Please wait a moment and try again.</string>
+    <string name="auth_error_reset_generic">Unable to send reset link right now. Please try again later.</string>
+
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="action_data_credit">Data credit</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_clear_filters">Clear filters</string>
+
+    <string name="search_stations_hint">Search station or road</string>
+    <string name="search_icon_description">Search stations</string>
+    <string name="filter_warnings_only">Warnings only</string>
+    <string name="filter_road_type_all">All roads</string>
+    <string name="filter_road_type_main">Main roads (A)</string>
+    <string name="filter_road_type_other">Other roads</string>
+    <string name="filter_road_type_description">Select road type filter</string>
+    <string name="filter_surface">Surface</string>
+    <string name="filter_surface_count">Surface (%1$d)</string>
+    <string name="filter_surface_sheet_title">Filter by road surface</string>
+    <string name="filter_empty_results">No stations match the active filters.</string>
+
+    <string name="map_last_updated_format">Updated: %1$s</string>
+    <string name="map_last_updated_never">Never</string>
+
+    <string name="sync_offline_showing_cached">Offline — showing cached stations</string>
+    <string name="sync_offline_no_cache">You are offline and no cached stations are saved yet.</string>
+    <string name="sync_error_showing_cached">Could not refresh stations. Showing cached data.</string>
+    <string name="sync_error_no_cache">Could not load road weather stations. Please try again.</string>
+
+    <plurals name="stations_visible_total_count">
+        <item quantity="one">%1$d / %2$d station</item>
+        <item quantity="other">%1$d / %2$d stations</item>
+    </plurals>
+
+    <string name="legend_title">Legend</string>
+    <string name="legend_expand_description">Expand legend</string>
+    <string name="legend_collapse_description">Collapse legend</string>
+    <string name="legend_warning_ring">Active warning</string>
+
+    <string name="data_credit_title">Data &amp; Map Credit</string>
+    <string name="data_credit_weather_source">Road weather data: Via Lietuva / eismoinfo.lt</string>
+    <string name="data_credit_map_source">Map tiles &amp; style: OpenFreeMap / OpenStreetMap contributors</string>
+
+    <string name="value_no_data">No data</string>
+    <string name="value_with_unit">%1$s %2$s</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_meters_per_second">m/s</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_km">km</string>
+
+    <string name="detail_road_surface">Road surface</string>
+    <string name="detail_grip_coefficient">Grip coefficient</string>
+    <string name="detail_air_temperature">Air temperature</string>
+    <string name="detail_road_temperature">Road temperature</string>
+    <string name="detail_wind">Wind</string>
+    <string name="detail_wind_gust_label">gust</string>
+    <string name="detail_precipitation">Precipitation</string>
+    <string name="detail_visibility">Visibility</string>
+    <string name="detail_collection_time">Collection time</string>
+    <string name="detail_warnings_header">Warnings &amp; notices</string>
+    <string name="detail_warnings_none">None</string>
+
+    <string name="surface_dry">Dry</string>
+    <string name="surface_damp">Damp</string>
+    <string name="surface_wet">Wet</string>
+    <string name="surface_snow">Snow</string>
+    <string name="surface_slush">Slush</string>
+    <string name="surface_unknown">Unknown</string>
+
+    <string name="precip_none">No precipitation</string>
+    <string name="precip_fog">Fog</string>
+    <string name="precip_mist">Mist</string>
+    <string name="precip_drizzle">Drizzle</string>
+    <string name="precip_light_drizzle">Light drizzle</string>
+    <string name="precip_light_precipitation">Light precipitation</string>
+    <string name="precip_light_rain">Light rain</string>
+    <string name="precip_light_rain_showers">Light rain showers</string>
+    <string name="precip_moderate_rain">Moderate rain</string>
+    <string name="precip_rain">Rain</string>
+    <string name="precip_snow">Snow</string>
+    <string name="precip_sleet">Sleet</string>
+
+    <string name="wind_dir_n">North</string>
+    <string name="wind_dir_ne">Northeast</string>
+    <string name="wind_dir_e">East</string>
+    <string name="wind_dir_se">Southeast</string>
+    <string name="wind_dir_s">South</string>
+    <string name="wind_dir_sw">Southwest</string>
+    <string name="wind_dir_w">West</string>
+    <string name="wind_dir_nw">Northwest</string>
+    <string name="wind_dir_calm">Calm</string>
+
+    <string name="warning_code_gs">Good weather conditions</string>
+    <string name="warning_code_nms">Uncomplicated weather conditions</string>
+    <string name="warning_code_ps">Satisfactory driving conditions</string>
+    <string name="warning_code_pk">Satisfactory driving conditions, poor visibility</string>
+    <string name="warning_code_bs">Poor driving conditions</string>
+    <string name="warning_code_bk">Poor driving conditions, poor visibility</string>
+    <string name="warning_code_ysms001">Severe weather conditions</string>
+    <string name="warning_code_ysms_01">Severe weather conditions (Level I)</string>
+    <string name="warning_code_ysms_02">Severe weather conditions (Level II–V)</string>
+    <string name="warning_code_ysms003">Estimated snowfall of 15 cm or more in 24 h</string>
+    <string name="warning_code_kr001">Rain — light precipitation</string>
+    <string name="warning_code_kr013">Freezing rain (glaze ice)</string>
+    <string name="warning_code_mat001">Visibility less than 300 m</string>
+    <string name="warning_code_kdb_001">Road surface: Dry</string>
+    <string name="warning_code_kdb_002">Road surface: Damp</string>
+    <string name="warning_code_kdb_003">Road surface: Wet</string>
+    <string name="warning_code_kdb_004">Road surface: Snow</string>
+    <string name="warning_code_kdb_057">Road surface: Slush</string>
+</resources>
